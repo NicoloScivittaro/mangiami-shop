@@ -1,0 +1,30 @@
+/* Atelier finish: quiet paper, raspberry rules and generous photographic rhythm. */
+::selection{background:#a22d4e;color:#f7f0e6}
+.hero-copy h1{font-weight:600;letter-spacing:-.06em}
+.hero-copy h1 em{position:relative}
+.hero-copy h1 em:after{content:'';position:absolute;left:4%;right:-8%;bottom:-5px;height:9px;border-top:1.5px solid var(--berry);border-radius:50%;transform:rotate(-5deg)}
+.halo{background:#ead0cb;border-radius:48% 52% 47% 53%;transform:rotate(-8deg)}
+.hero-visual img{filter:drop-shadow(0 18px 14px #38231f0b)}
+.hero-end{gap:40px}
+.hand-note{border-bottom:1px solid #a22d4e60;padding:0 0 13px}
+.creations{background:#38231f radial-gradient(ellipse at 50% 40%,#6d403935,transparent 72%)}
+.creation figure{border:6px solid #f7f0e6;box-shadow:0 25px 45px #170b0b40}
+.creation>div{padding-top:25px}
+.creation h3{font-size:clamp(26px,2.7vw,43px)}
+.creations-top h2 em{color:#e5b8bb}
+.config-heading h2 em{color:var(--berry)}
+.config-section{background:radial-gradient(ellipse at 15% 50%,#ead0cb30,transparent 55%)}
+.config-steps{border-bottom:1px solid var(--line);padding-bottom:25px}
+.config-body h3{font-style:italic;font-size:clamp(40px,4.5vw,66px)}
+.choice-list button{transition:padding .2s,color .2s}
+.choice-list button:hover{padding-left:10px;color:var(--berry)}
+.color-field legend{font-family:var(--serif);font-size:22px;font-style:italic}
+.preview-halo{border-radius:48% 52% 46% 54%;background:#ead0cb85;box-shadow:inset 0 0 60px #f7f0e670}
+.preview-caption{color:var(--berry)}
+.lab-photo{border-radius:0 45% 0 0;overflow:hidden}
+.lab-copy h2 em{color:var(--berry)}
+.lab-signature{border-bottom:1px solid #a22d4e55;padding-bottom:15px;width:fit-content}
+.footer-top em{position:relative}
+.footer-top em:after{content:'';position:absolute;bottom:-12px;left:0;right:0;border-top:1px solid #e0b4b9;border-radius:50%;height:10px;transform:rotate(-4deg)}
+@media(min-width:1000px){.gallery{gap:45px}.creation:nth-child(2){margin-top:-20px}.creations-top p{padding-bottom:10px}.lab-copy h2{line-height:.86}}
+@media(max-width:600px){.hero-copy h1 em:after{height:6px;bottom:-3px}.hero-end{gap:15px}.creation figure{border-width:4px}.config-body h3{font-size:44px}.color-field legend{font-size:21px}.lab-photo{border-radius:0 35% 0 0}.hand-note{padding-bottom:8px}}

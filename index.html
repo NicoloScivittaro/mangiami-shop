@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f0e6" />
+    <meta
+      name="description"
+      content="Mangiami Shop, laboratorio di pasticceria e cake design a Nettuno. Una demo creativa per immaginare la tua torta personalizzata."
+    />
+    <link rel="icon" href="/favicon.svg" />
+    <title>Mangiami Shop — Un desiderio, strato dopo strato</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Vai al contenuto</a>
+    <header>
+      <a class="brand" href="#top" aria-label="Mangiami Shop, inizio"
+        >mangiami<span>.</span></a
+      >
+      <nav aria-label="Navigazione principale">
+        <a href="#creazioni">Le creazioni</a
+        ><a href="#laboratorio">Il laboratorio</a>
+      </nav>
+      <a class="header-cta" href="#configuratore"
+        >Iniziamo da un desiderio <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <h1>Un desiderio.<br />Strato dopo<br /><em>strato.</em></h1>
+          <p>Torte personalizzate, pensate per il tuo momento.</p>
+          <div class="hero-actions">
+            <a class="button" href="#configuratore"
+              >Crea la tua torta <span aria-hidden="true">↗</span></a
+            ><a class="text-link" href="#laboratorio">Scopri il laboratorio</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="halo"></div>
+          <img
+            src="/assets/hero.webp"
+            alt="Torta illustrativa con crema al lampone, cioccolato e strati di pan di Spagna"
+            fetchpriority="high"
+          /><span class="hand-note"
+            >fatto per<br />il tuo momento <i aria-hidden="true">♡</i></span
+          >
+        </div>
+        <a class="hero-end" href="#strati"
+          ><i></i><span>La felicità ha i suoi strati.</span><i></i
+          ><b aria-hidden="true">↓</b></a
+        >
+      </section>
+      <section class="story" id="strati" aria-labelledby="story-title">
+        <div class="story-sticky">
+          <div class="story-copy">
+            <h2 id="story-title">
+              La felicità<br />
+              ha i suoi <em>strati.</em>
+            </h2>
+            <p>
+              Ogni dettaglio trova il suo posto.<br />Il prossimo potrebbe
+              essere il tuo.
+            </p>
+            <div class="story-steps" aria-label="Fasi della torta">
+              <button data-phase="0" class="active">
+                <span>01</span>
+                <div>
+                  <h3>La base</h3>
+                  <p>Il primo gesto, quello che sostiene tutto.</p>
+                </div></button
+              ><button data-phase="1">
+                <span>02</span>
+                <div>
+                  <h3>Il cuore</h3>
+                  <p>La farcitura che dà carattere al tuo desiderio.</p>
+                </div></button
+              ><button data-phase="2">
+                <span>03</span>
+                <div>
+                  <h3>La carezza</h3>
+                  <p>Una veste di crema, morbida ed elegante.</p>
+                </div></button
+              ><button data-phase="3">
+                <span>04</span>
+                <div>
+                  <h3>Il tuo tocco</h3>
+                  <p>Un colore, un dettaglio. Qualcosa che parla di te.</p>
+                </div>
+              </button>
+            </div>
+            <button class="motion-control" aria-pressed="false">
+              Ferma le animazioni
+            </button>
+          </div>
+          <div class="story-stage">
+            <span class="stage-counter">01 / 04</span>
+            <div id="story-cake"></div>
+            <span class="stage-note">Una piccola architettura di felicità.</span
+            ><small>Modello 3D illustrativo · scorri per comporre</small>
+          </div>
+        </div>
+      </section>
+      <section class="creations" id="creazioni">
+        <div class="creations-top">
+          <h2>Piccoli capolavori.<br /><em>Grandi occasioni.</em></h2>
+          <p>Un’idea da cui partire.<br />E tutto lo spazio per farla tua.</p>
+        </div>
+        <div class="gallery">
+          <button class="creation" data-preset="lampone">
+            <figure>
+              <img
+                src="/assets/cake-1.webp"
+                alt="Ispirazione illustrativa: torta avorio e lampone con ciliegie"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <h3>Romantica, a modo tuo.</h3>
+              <span>PARTI DA QUESTA IDEA ↗</span>
+            </div></button
+          ><button class="creation" data-preset="cacao">
+            <figure>
+              <img
+                src="/assets/cake-2.webp"
+                alt="Ispirazione illustrativa: torta al cioccolato con lamponi"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <h3>Il lato goloso.</h3>
+              <span>PARTI DA QUESTA IDEA ↗</span>
+            </div></button
+          ><button class="creation" data-preset="pistacchio">
+            <figure>
+              <img
+                src="/assets/cake-3.webp"
+                alt="Ispirazione illustrativa: torta verde pistacchio con fiori"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <h3>Un piccolo incanto.</h3>
+              <span>PARTI DA QUESTA IDEA ↗</span>
+            </div>
+          </button>
+        </div>
+        <p class="image-note">
+          Immagini create per il concept. Sono ispirazioni illustrative, non
+          fotografie del catalogo del laboratorio.
+        </p>
+      </section>
+      <section
+        class="config-section"
+        id="configuratore"
+        aria-labelledby="config-title"
+      >
+        <div class="config-heading">
+          <h2 id="config-title">La tua torta,<br /><em>a modo tuo.</em></h2>
+          <p>
+            Tu immagina. Noi mettiamo insieme i dettagli.<br />Poi ne parliamo
+            con il laboratorio.
+          </p>
+        </div>
+        <div class="config-layout">
+          <div class="preview-column">
+            <div class="cake-preview">
+              <div class="preview-halo"></div>
+              <div id="config-cake"></div>
+              <span class="cake-writing"></span
+              ><span class="preview-turn"
+                >Una piccola anteprima, un grande desiderio.</span
+              >
+            </div>
+            <div class="preview-caption">
+              <span>LA TUA CREAZIONE</span
+              ><span class="portion-preview">10–12 persone</span>
+            </div>
+            <p>
+              Anteprima illustrativa. Aspetto, porzioni e decorazioni reali
+              saranno definiti insieme al laboratorio.
+            </p>
+          </div>
+          <form class="config-form" novalidate>
+            <ol class="config-steps" aria-label="Passaggi del configuratore">
+              <li class="active">Occasione</li>
+              <li>Gusti</li>
+              <li>Stile</li>
+              <li>Dettagli</li>
+              <li>Riepilogo</li>
+            </ol>
+            <div class="config-step-number">01 / 05</div>
+            <div class="config-body"></div>
+            <p class="form-error" role="alert"></p>
+            <div class="config-actions">
+              <button type="button" class="config-back text-link" disabled>
+                Indietro</button
+              ><button type="button" class="config-next button">
+                Continua <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="config-disclaimer">
+              Una richiesta, non un ordine confermato. Prezzo, gusti, dimensioni
+              e disponibilità si concordano direttamente. Per allergie o
+              esigenze alimentari, parla con il laboratorio prima di scegliere.
+            </p>
+          </form>
+        </div>
+      </section>
+      <section class="lab" id="laboratorio">
+        <div class="lab-photo">
+          <img
+            src="/assets/workshop.webp"
+            alt="Mani che decorano una torta: immagine illustrativa creata per la demo"
+            loading="lazy"
+          /><small>IMMAGINE ILLUSTRATIVA DEL CONCEPT</small>
+        </div>
+        <div class="lab-copy">
+          <span class="section-label">MANGIAMI SHOP · NETTUNO</span>
+          <h2>Prima le mani.<br />Poi la <em>magia.</em></h2>
+          <p class="lab-lead">
+            Un momento speciale merita qualcosa che gli somigli.
+          </p>
+          <p>
+            Da un’idea, un colore, una piccola ispirazione nasce una
+            conversazione. Racconta al laboratorio come immagini la tua torta:
+            il gusto e i dettagli prenderanno forma insieme.
+          </p>
+          <a class="text-link" href="#configuratore"
+            >Raccontaci la tua idea <span aria-hidden="true">↗</span></a
+          ><span class="lab-signature">la dolcezza, fatta personale.</span>
+        </div>
+      </section>
+      <section class="faq">
+        <h2>Un’ultima<br /><em>curiosità?</em></h2>
+        <div class="faq-list">
+          <details>
+            <summary>Come funziona la richiesta?</summary>
+            <p>
+              Componi la tua idea, controlla il riepilogo e apri WhatsApp. Il
+              testo è già pronto, ma sei tu a scegliere se inviarlo. Solo il
+              laboratorio può confermare ordine, prezzo e disponibilità.
+            </p>
+          </details>
+          <details>
+            <summary>Quanto costa la mia torta?</summary>
+            <p>
+              Non mostriamo un prezzo automatico: dimensioni, ingredienti e
+              lavorazioni richiedono un preventivo del laboratorio. La
+              configurazione serve a spiegare meglio il tuo desiderio.
+            </p>
+          </details>
+          <details>
+            <summary>Posso aggiungere immagini di riferimento?</summary>
+            <p>
+              Sì, fino a tre immagini. Restano in questa pagina e non vengono
+              caricate online. Dopo aver aperto WhatsApp dovrai allegarle
+              manualmente nella chat.
+            </p>
+          </details>
+          <details>
+            <summary>Per quando posso richiederla?</summary>
+            <p>
+              Indica la data desiderata nel configuratore. Non equivale a una
+              prenotazione: tempi di preparazione, ritiro e disponibilità vanno
+              concordati con il laboratorio.
+            </p>
+          </details>
+          <details>
+            <summary>E per allergie o esigenze alimentari?</summary>
+            <p>
+              Contatta direttamente il laboratorio prima di scegliere. Il
+              configuratore non certifica ingredienti, assenza di allergeni o
+              prevenzione delle contaminazioni.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <h2>Facciamo spazio<br />a qualcosa di <em>dolce.</em></h2>
+        <a
+          href="#configuratore"
+          class="footer-round"
+          aria-label="Componi la tua torta"
+          >↗</a
+        >
+      </div>
+      <div class="footer-bottom">
+        <a class="brand" href="#top">mangiami<span>.</span></a>
+        <address>
+          Via XXIV Maggio, 31<br />00048 Nettuno · Roma<br /><a
+            href="https://www.google.com/maps/search/?api=1&query=Mangiami+Shop+Via+XXIV+Maggio+31+Nettuno"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Vieni a trovarci ↗</a
+          >
+        </address>
+        <div>
+          <a class="footer-phone" href="tel:+393886297737">388 629 7737</a>
+          <p>Iniziamo da una chiacchierata.</p>
+          <button class="privacy-open">Privacy della demo</button>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>MANGIAMI SHOP / CONCEPT DIMOSTRATIVO</span
+        ><span>Digital experience by <strong>Betamola Studio.</strong></span>
+      </div>
+    </footer>
+    <div class="toast" role="status"></div>
+    <dialog id="privacy-dialog" aria-labelledby="privacy-title">
+      <button class="dialog-close" aria-label="Chiudi">×</button>
+      <h2 id="privacy-title">Solo la tua <em>idea.</em></h2>
+      <p>
+        Questa demo non usa analytics o backend e non salva dati personali. Le
+        immagini vengono visualizzate solo nella pagina, non caricate su server.
+        Alla chiusura i riferimenti locali vengono revocati. Il link WhatsApp
+        condivide il riepilogo con WhatsApp quando lo apri; le foto non sono
+        incluse e nessun messaggio viene inviato automaticamente. I link esterni
+        seguono le rispettive informative. Contatti forniti nel brief; orari,
+        contenuti commerciali e uso del marchio da approvare con il titolare
+        prima della pubblicazione.
+      </p>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
